@@ -76,9 +76,9 @@ Since the record is empty, the total sum is 0.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 2 ms (beats 15.44%)  
-**Memory:** 12.8 MB (beats 26.44%)  
-**Submitted:** 2026-11-06T15:12:37.395Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 12.8 MB (beats 36.11%)  
+**Submitted:** 2026-12-03T17:25:33.130Z  
 
 ```cpp
 class Solution {
