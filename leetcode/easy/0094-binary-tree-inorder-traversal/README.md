@@ -50,9 +50,9 @@ Given the `root` of a binary tree, return  *the inorder traversal of its nodes' 
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 13.5 MB (beats 6.10%)  
-**Submitted:** 2026-09-24T13:21:51.331Z  
+**Runtime:** 4 ms (beats 0.35%)  
+**Memory:** 13.4 MB (beats 5.66%)  
+**Submitted:** 2026-12-05T17:36:40.720Z  
 
 ```cpp
 /**
