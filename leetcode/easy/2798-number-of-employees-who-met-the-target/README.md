@@ -14,6 +14,8 @@ Return  *the integer denoting the number of employees who worked at least*  `tar
 
  
 
+Original
+C++
  **Example 1:** 
 
 ```
@@ -50,8 +52,8 @@ There are 0 employees who met the target.
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 24.5 MB (beats 74.68%)  
-**Submitted:** 2026-11-09T14:15:52.191Z  
+**Memory:** 24.5 MB (beats 61.55%)  
+**Submitted:** 2026-12-06T16:29:13.050Z  
 
 ```cpp
 class Solution {
