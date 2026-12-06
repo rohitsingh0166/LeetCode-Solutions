@@ -51,9 +51,9 @@ The absolute difference between the element sum and digit sum is |10 - 10| = 0.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 1 ms (beats 21.77%)  
-**Memory:** 19.2 MB (beats 94.60%)  
-**Submitted:** 2026-11-12T15:28:32.325Z  
+**Runtime:** 1 ms (beats 26.27%)  
+**Memory:** 19.3 MB (beats 37.27%)  
+**Submitted:** 2026-12-06T16:29:57.885Z  
 
 ```cpp
 
