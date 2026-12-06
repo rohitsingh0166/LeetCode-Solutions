@@ -52,8 +52,8 @@ There are 0 employees who met the target.
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 24.5 MB (beats 61.55%)  
-**Submitted:** 2026-12-06T16:29:13.050Z  
+**Memory:** 24.5 MB (beats 28.09%)  
+**Submitted:** 2026-12-06T16:29:24.971Z  
 
 ```cpp
 class Solution {
