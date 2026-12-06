@@ -58,7 +58,7 @@ Qualify
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-10-31T16:50:59.827Z  
+**Submitted:** 2026-12-06T16:28:51.664Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
