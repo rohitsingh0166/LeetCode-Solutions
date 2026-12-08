@@ -12,30 +12,37 @@ You can return the answer in any order.
 
  
 
+Original
+C++
  **Example 1:** 
 
-```
-Input: nums = [2,7,11,15], target = 9
-Output: [0,1]
-Explanation: Because nums[0] + nums[1] == 9, we return [0, 1].
+ **Input:**  `nums = [2,7,11,15], target = 9`
 
-```
+ **Output:**  `[0,1]`
+
+ **Explanation:** 
+
+The sum of `nums[0]` and `nums[1]` is `2 + 7 = 9`, which equals the target. Therefore, the indices `[0, 1]` are returned.
 
  **Example 2:** 
 
-```
-Input: nums = [3,2,4], target = 6
-Output: [1,2]
+ **Input:**  `nums = [3,2,4], target = 6`
 
-```
+ **Output:**  `[1,2]`
+
+ **Explanation:** 
+
+The sum of `nums[1]` and `nums[2]` is `2 + 4 = 6`, which equals the target. Therefore, the indices `[1, 2]` are returned.
 
  **Example 3:** 
 
-```
-Input: nums = [3,3], target = 6
-Output: [0,1]
+ **Input:**  `nums = [3,3], target = 6`
 
-```
+ **Output:**  `[0,1]`
+
+ **Explanation:** 
+
+The sum of `nums[0]` and `nums[1]` is `3 + 3 = 6`, which equals the target. Therefore, the indices `[0, 1]` are returned.
 
  
 
@@ -53,9 +60,9 @@ Output: [0,1]
 ## Solution
 
 **Language:** C++  
-**Runtime:** 43 ms (beats 25.84%)  
-**Memory:** 14.1 MB (beats 89.18%)  
-**Submitted:** 2026-09-18T11:29:48.353Z  
+**Runtime:** 45 ms (beats 14.79%)  
+**Memory:** 14.1 MB (beats 87.12%)  
+**Submitted:** 2026-12-08T14:00:28.382Z  
 
 ```cpp
 class Solution {
