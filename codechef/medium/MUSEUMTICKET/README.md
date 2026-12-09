@@ -54,7 +54,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T15:27:05.567Z  
+**Submitted:** 2026-12-09T15:31:46.600Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -64,9 +64,20 @@ int main() {
     int t;
     cin>>t;
     while(t--){
-        int n
+        int n;
+        cin>>n;
+        int mn=INT_MAX;
+        int ans=0;
+        for(int i=0; i<n; i++){
+            int x; 
+            cin>>x;
+            mn=min(mn,x);
+            ans+=mn;
+            
+        }
+        cout<<ans<<endl;
     }
-
+return 0;
 }
 
 ```
