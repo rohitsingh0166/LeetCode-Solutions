@@ -56,7 +56,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T15:47:09.466Z  
+**Submitted:** 2026-12-09T15:47:17.489Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -72,25 +72,25 @@ int main() {
         int a[100];
         int mn = INT_MAX;
         for (int i = 0; i < n; i++) {
-           
+
             cin >> a[i];
-            
+
             mn = min(mn, a[i]);
         }
-        int sum=mn;
-        bool skip=false;
-       for(int i=0;i<n; i++){
-           if(a[i]==mn && !skip){
-               skip=true;
-               continue;
-               
-           }
-           sum+=min(a[i],2*mn);
-       }
-       cout<<sum<<endl;
-}
-return 0;
-    
+        int sum = mn;
+        bool skip = false;
+        for (int i = 0; i < n; i++) {
+            if (a[i] == mn && !skip) {
+                skip = true;
+                continue;
+
+            }
+            sum += min(a[i], 2 * mn);
+        }
+        cout << sum << endl;
+    }
+    return 0;
+
 }
 ```
 
