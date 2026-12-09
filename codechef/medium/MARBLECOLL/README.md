@@ -56,15 +56,29 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T15:32:26.473Z  
+**Submitted:** 2026-12-09T15:38:45.746Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
 using namespace std;
 
 int main() {
-	// your code goes here
-
+int t;
+cin>>t;
+while(t--){
+    int n;
+    cin>>n;
+    int sum=0;
+    int mn=INT_MAX;
+    for(int i=0; i<n; i++){
+        int x;
+        cin>>x;
+        sum+=x;
+        mn=min(mn,x);
+    }
+    cout<<min(sum,(2*n-1)*mn)<<endl;
+}
+return 0;
 }
 
 ```
