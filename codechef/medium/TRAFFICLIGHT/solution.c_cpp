@@ -1,15 +1,16 @@
 #include <bits/stdc++.h>
+
 using namespace std;
 
 int main() {
-	int g,r,t;
-	cin>>g>>r>>t;
-	int rem =t%(g+r);
-	if(rem<g){
-	    cout<<"Green"<<endl;
-	}else{
-	    cout<<"Red"<<endl;
-	}
-return 0;
+    int g, r, t;
+    cin >> g >> r >> t;
+    int rem = t % (g + r);
+    if (rem < g) {
+        cout << "Green" << endl;
+    } else {
+        cout << "Red" << endl;
+    }
+    return 0;
 
 }
