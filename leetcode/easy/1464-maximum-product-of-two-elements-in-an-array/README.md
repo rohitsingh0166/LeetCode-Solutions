@@ -50,9 +50,9 @@ Output: 12
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 13.6 MB (beats 21.26%)  
-**Submitted:** 2026-12-10T09:55:56.313Z  
+**Runtime:** 0 ms  
+**Memory:** 8.2 MB  
+**Submitted:** 2026-12-10T09:56:07.584Z  
 
 ```cpp
 class Solution {
