@@ -51,9 +51,9 @@ Explanation: There are no palindromic strings, so the empty string is returned.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 16 ms (beats 8.20%)  
-**Memory:** 29.9 MB (beats 7.08%)  
-**Submitted:** 2026-12-01T17:41:27.528Z  
+**Runtime:** 12 ms (beats 21.68%)  
+**Memory:** 29.9 MB (beats 12.19%)  
+**Submitted:** 2026-12-11T15:38:33.989Z  
 
 ```cpp
 
