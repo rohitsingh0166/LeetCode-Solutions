@@ -29,6 +29,8 @@ Given a roman numeral, convert it to an integer.
 
  
 
+Original
+C++
  **Example 1:** 
 
 ```
@@ -67,9 +69,9 @@ Explanation: M = 1000, CM = 900, XC = 90 and IV = 4.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 16 ms (beats 5.35%)  
-**Memory:** 13.4 MB (beats 37.92%)  
-**Submitted:** 2026-08-26T15:32:25.818Z  
+**Runtime:** 14 ms (beats 18.01%)  
+**Memory:** 13.1 MB (beats 44.17%)  
+**Submitted:** 2026-12-12T15:19:26.049Z  
 
 ```cpp
 class Solution {
