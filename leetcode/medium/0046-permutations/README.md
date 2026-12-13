@@ -45,9 +45,9 @@ Output: [[1]]
 ## Solution
 
 **Language:** C++  
-**Runtime:** 2 ms (beats 35.22%)  
-**Memory:** 10.6 MB (beats 62.02%)  
-**Submitted:** 2026-11-16T17:56:08.789Z  
+**Runtime:** 1 ms (beats 63.89%)  
+**Memory:** 10.6 MB (beats 39.09%)  
+**Submitted:** 2026-12-13T11:28:36.577Z  
 
 ```cpp
 class Solution {
