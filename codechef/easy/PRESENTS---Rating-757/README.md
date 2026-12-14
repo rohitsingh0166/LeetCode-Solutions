@@ -49,7 +49,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T16:18:17.267Z  
+**Submitted:** 2026-12-14T16:19:20.240Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -65,7 +65,7 @@ int main() {
         if (n < 4) {
             cout << n << endl;
         } else {
-            cout << "4" << endl;
+            cout << n - (n / 5) << endl;
         }
     }
     return 0;
