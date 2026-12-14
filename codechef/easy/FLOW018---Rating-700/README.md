@@ -43,13 +43,13 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T16:22:36.266Z  
+**Submitted:** 2026-12-14T16:24:27.938Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
 
 using namespace std;
-int fact(int n) {
+long long fact(int n) {
     if (n == 0 || n == 1)
         return 1;
     return n * fact(n - 1);
