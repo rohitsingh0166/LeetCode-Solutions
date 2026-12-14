@@ -71,7 +71,7 @@ This makes for a total of $15 + 4 = 19$ sticks, and at $9$ sticks per plate he w
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T11:26:24.437Z  
+**Submitted:** 2026-12-14T16:13:30.311Z  
 
 ```c_cpp
 
