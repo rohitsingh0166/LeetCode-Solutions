@@ -1,0 +1,21 @@
+
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int t;
+    cin >> t;
+
+    while (t--) {
+        int x, y, r;
+        cin >> x >> y >> r;
+
+        int total = x + r / 30;
+
+        int ans = (total + y - 1) / y;
+
+        cout << ans << endl;
+    }
+
+    return 0;
+}
