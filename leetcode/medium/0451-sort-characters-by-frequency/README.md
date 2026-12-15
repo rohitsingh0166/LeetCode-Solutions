@@ -52,9 +52,9 @@ Note that 'A' and 'a' are treated as two different characters.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 2 ms (beats 87.55%)  
-**Memory:** 11.5 MB (beats 29.47%)  
-**Submitted:** 2026-12-15T03:46:32.176Z  
+**Runtime:** 0 ms  
+**Memory:** 7.7 MB  
+**Submitted:** 2026-12-15T03:46:50.778Z  
 
 ```cpp
 
