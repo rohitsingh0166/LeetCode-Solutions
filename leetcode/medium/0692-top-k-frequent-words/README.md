@@ -47,9 +47,9 @@ Explanation: "the", "is", "sunny" and "day" are the four most frequent words, wi
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms  
-**Memory:** 8.5 MB  
-**Submitted:** 2026-12-15T04:15:21.244Z  
+**Runtime:** 5 ms (beats 47.61%)  
+**Memory:** 18.1 MB (beats 57.37%)  
+**Submitted:** 2026-12-15T04:16:52.202Z  
 
 ```cpp
 
