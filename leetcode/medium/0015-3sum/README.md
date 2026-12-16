@@ -10,6 +10,8 @@ Notice that the solution set must not contain duplicate triplets.
 
  
 
+Original
+C++
  **Example 1:** 
 
 ```
@@ -46,15 +48,15 @@ Explanation: The only possible triplet sums up to 0.
 
  **Constraints:** 
 
-- 3 <= nums.length <= 3000
-- -105 <= nums[i] <= 105
+- `3 <= nums.length <= 3000`
+- `-105 <= nums[i] <= 105`
 
 ## Solution
 
 **Language:** C++  
-**Runtime:** 43 ms (beats 83.21%)  
-**Memory:** 28.9 MB (beats 90.99%)  
-**Submitted:** 2026-10-23T18:09:23.828Z  
+**Runtime:** 45 ms (beats 82.50%)  
+**Memory:** 28.9 MB (beats 76.82%)  
+**Submitted:** 2026-12-16T18:07:13.833Z  
 
 ```cpp
 class Solution {
