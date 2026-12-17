@@ -14,85 +14,79 @@ An input string is valid if:
 
  
 
+Original
+C++
  **Example 1:** 
 
- **Input:**  s = "()"
+ **Input:** s = "()"
 
- **Output:**  true
+ **Output:** true
 
  **Example 2:** 
 
- **Input:**  s = "()[]{}"
+ **Input:** s = "()[]{}"
 
- **Output:**  true
+ **Output:** true
 
  **Example 3:** 
 
- **Input:**  s = "(]"
+ **Input:** s = "(]"
 
- **Output:**  false
+ **Output:** false
 
  **Example 4:** 
 
- **Input:**  s = "([])"
+ **Input:** s = "([])"
 
- **Output:**  true
+ **Output:** true
 
  **Example 5:** 
 
- **Input:**  s = "([)]"
+ **Input:** s = "([)]"
 
- **Output:**  false
+ **Output:** false
 
  
 
  **Constraints:** 
 
-- 1 <= s.length <= 104
-- s consists of parentheses only '()[]{}'.
+- `1 <= s.length <= 104`
+- `s` consists of parentheses only `'()[]{}'`.
 
 ## Solution
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 9 MB (beats 36.94%)  
-**Submitted:** 2026-09-25T14:28:32.368Z  
+**Memory:** 8.7 MB (beats 68.90%)  
+**Submitted:** 2026-12-17T16:05:25.662Z  
 
 ```cpp
-// Leethub Test
-class Solution {
-public:
-    bool isValid(string s) {
-        stack<char> st;
+            } 
+            else {
+                if (st.empty()) {
+                    return false;
+                }
 
-        for (char c : s) {
-            if (c == '(' || c == '{' || c == '[') {
-                st.push(c);
-            } 
-            else {
-                if (st.empty()) {
-                    return false;
-                }
+                if (c == ')' && st.top() != '(') {
+                    return false;
+                }
 
-                if (c == ')' && st.top() != '(') {
-                    return false;
-                }
+                if (c == '}' && st.top() != '{') {
+                    return false;
+                }
 
-                if (c == '}' && st.top() != '{') {
-                    return false;
-                }
+                if (c == ']' && st.top() != '[') {
+                    return false;
+                }
 
-                if (c == ']' && st.top() != '[') {
-                    return false;
-                }
+                st.pop();
+            }
+        }
 
-                st.pop();
-            }
-        }
-
-        return st.empty();
-    }
+        return st.empty();
+    }
 };
+
 ```
 
 ---
