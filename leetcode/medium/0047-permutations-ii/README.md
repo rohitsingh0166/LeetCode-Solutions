@@ -4,10 +4,12 @@
 
 ## Problem
 
-Given a collection of numbers, `nums`, that might contain duplicates, return  *all possible unique permutations  **in any order**.* 
+Given a collection of numbers, `nums`, that might contain duplicates, return *all possible unique permutations **in any order**.* 
 
  
 
+Original
+C++
  **Example 1:** 
 
 ```
@@ -31,15 +33,15 @@ Output: [[1,2,3],[1,3,2],[2,1,3],[2,3,1],[3,1,2],[3,2,1]]
 
  **Constraints:** 
 
-- 1 <= nums.length <= 8
-- -10 <= nums[i] <= 10
+- `1 <= nums.length <= 8`
+- `-10 <= nums[i] <= 10`
 
 ## Solution
 
 **Language:** C++  
-**Runtime:** 4 ms (beats 42.63%)  
-**Memory:** 12 MB (beats 49.23%)  
-**Submitted:** 2026-10-06T16:14:22.021Z  
+**Runtime:** 2 ms (beats 72.36%)  
+**Memory:** 11.9 MB (beats 41.48%)  
+**Submitted:** 2026-12-18T16:04:14.244Z  
 
 ```cpp
 class Solution {
