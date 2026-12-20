@@ -53,7 +53,7 @@ Similar to the previous explanation, the maximum total score that Team B can ach
 **Language:** C++  
 **Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-19T16:57:31.130Z  
+**Submitted:** 2026-12-20T17:17:57.962Z  
 
 ```cpp
 
