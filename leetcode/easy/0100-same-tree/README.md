@@ -38,15 +38,15 @@ Output: false
 
  **Constraints:** 
 
-- The number of nodes in both trees is in the range [0, 100].
-- -104 <= Node.val <= 104
+- The number of nodes in both trees is in the range `[0, 100]`.
+- `-104 <= Node.val <= 104`
 
 ## Solution
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 12.6 MB (beats 98.63%)  
-**Submitted:** 2026-12-07T17:34:28.233Z  
+**Memory:** 12.9 MB (beats 40.99%)  
+**Submitted:** 2026-12-22T13:47:34.991Z  
 
 ```cpp
 /**
