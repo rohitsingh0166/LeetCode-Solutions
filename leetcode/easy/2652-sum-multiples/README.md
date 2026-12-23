@@ -4,9 +4,9 @@
 
 ## Problem
 
-Given a positive integer `n`, find the sum of all integers in the range `[1, n]`  **inclusive**  that are divisible by `3`, `5`, or `7`.
+Given a positive integer `n`, find the sum of all integers in the range `[1, n]` **inclusive** that are divisible by `3`, `5`, or `7`.
 
-Return  *an integer denoting the sum of all numbers in the given range satisfying the constraint.* 
+Return *an integer denoting the sum of all numbers in the given range satisfying the constraint.* 
 
  
 
@@ -43,14 +43,14 @@ Explanation: Numbers in the range [1, 9] that are divisible by 3, 5, or 7 are 3,
 
  **Constraints:** 
 
-- 1 <= n <= 103
+- `1 <= n <= 103`
 
 ## Solution
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 8.6 MB (beats 26.20%)  
-**Submitted:** 2026-12-02T18:14:17.248Z  
+**Memory:** 8.8 MB (beats 19.91%)  
+**Submitted:** 2026-12-23T17:07:56.154Z  
 
 ```cpp
 
