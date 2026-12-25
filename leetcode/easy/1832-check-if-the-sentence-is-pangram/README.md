@@ -4,9 +4,9 @@
 
 ## Problem
 
-A  **pangram**  is a sentence where every letter of the English alphabet appears at least once.
+A **pangram** is a sentence where every letter of the English alphabet appears at least once.
 
-Given a string `sentence` containing only lowercase English letters, return `true` *if* `sentence` *is a  **pangram**, or* `false` *otherwise.* 
+Given a string `sentence` containing only lowercase English letters, return `true` *if* `sentence` *is a **pangram**, or* `false` *otherwise.* 
 
  
 
@@ -33,15 +33,15 @@ Output: false
 
  **Constraints:** 
 
-- 1 <= sentence.length <= 1000
-- sentence consists of lowercase English letters.
+- `1 <= sentence.length <= 1000`
+- `sentence` consists of lowercase English letters.
 
 ## Solution
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 8.8 MB (beats 75.20%)  
-**Submitted:** 2026-11-18T18:12:47.913Z  
+**Memory:** 8.8 MB (beats 40.30%)  
+**Submitted:** 2026-12-25T15:40:55.762Z  
 
 ```cpp
 class Solution {
