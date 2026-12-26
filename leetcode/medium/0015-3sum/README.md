@@ -54,9 +54,9 @@ Explanation: The only possible triplet sums up to 0.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 45 ms (beats 82.50%)  
-**Memory:** 28.9 MB (beats 76.82%)  
-**Submitted:** 2026-12-16T18:07:13.833Z  
+**Runtime:** 46 ms (beats 76.50%)  
+**Memory:** 28.7 MB (beats 99.45%)  
+**Submitted:** 2026-12-26T14:40:38.810Z  
 
 ```cpp
 class Solution {
