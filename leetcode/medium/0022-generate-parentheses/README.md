@@ -4,10 +4,12 @@
 
 ## Problem
 
-Given `n` pairs of parentheses, write a function to  *generate all combinations of well-formed parentheses*.
+Given `n` pairs of parentheses, write a function to *generate all combinations of well-formed parentheses*.
 
  
 
+Original
+C++
  **Example 1:** 
 
 ```
@@ -28,14 +30,14 @@ Output: ["()"]
 
  **Constraints:** 
 
-- 1 <= n <= 8
+- `1 <= n <= 8`
 
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 15.8 MB (beats 33.80%)  
-**Submitted:** 2026-10-09T08:10:57.166Z  
+**Runtime:** 7 ms (beats 19.24%)  
+**Memory:** 15.7 MB (beats 34.66%)  
+**Submitted:** 2026-12-28T17:02:48.965Z  
 
 ```cpp
 class Solution {
