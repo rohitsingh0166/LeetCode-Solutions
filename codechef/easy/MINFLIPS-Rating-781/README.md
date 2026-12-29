@@ -61,7 +61,7 @@ Output
 **Language:** C++  
 **Runtime:** 0.01 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-28T16:57:14.142Z  
+**Submitted:** 2026-12-29T06:41:18.853Z  
 
 ```cpp
 
