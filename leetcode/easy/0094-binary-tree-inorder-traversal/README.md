@@ -4,55 +4,55 @@
 
 ## Problem
 
-Given the `root` of a binary tree, return  *the inorder traversal of its nodes' values*.
+Given the `root` of a binary tree, return *the inorder traversal of its nodes' values*.
 
  
 
  **Example 1:** 
 
- **Input:**  root = [1,null,2,3]
+ **Input:** root = [1,null,2,3]
 
- **Output:**  [1,3,2]
+ **Output:** [1,3,2]
 
  **Explanation:** 
 
  **Example 2:** 
 
- **Input:**  root = [1,2,3,4,5,null,8,null,null,6,7,9]
+ **Input:** root = [1,2,3,4,5,null,8,null,null,6,7,9]
 
- **Output:**  [4,2,6,5,7,1,3,9,8]
+ **Output:** [4,2,6,5,7,1,3,9,8]
 
  **Explanation:** 
 
  **Example 3:** 
 
- **Input:**  root = []
+ **Input:** root = []
 
- **Output:**  []
+ **Output:** []
 
  **Example 4:** 
 
- **Input:**  root = [1]
+ **Input:** root = [1]
 
- **Output:**  [1]
+ **Output:** [1]
 
  
 
  **Constraints:** 
 
-- The number of nodes in the tree is in the range [0, 100].
-- -100 <= Node.val <= 100
+- The number of nodes in the tree is in the range `[0, 100]`.
+- `-100 <= Node.val <= 100`
 
  
 
- **Follow up:**  Recursive solution is trivial, could you do it iteratively?
+ **Follow up:** Recursive solution is trivial, could you do it iteratively?
 
 ## Solution
 
 **Language:** C++  
-**Runtime:** 4 ms (beats 0.35%)  
-**Memory:** 13.4 MB (beats 5.66%)  
-**Submitted:** 2026-12-05T17:36:40.720Z  
+**Runtime:** 2 ms (beats 4.34%)  
+**Memory:** 13.6 MB (beats 5.40%)  
+**Submitted:** 2026-12-29T03:27:47.903Z  
 
 ```cpp
 /**
