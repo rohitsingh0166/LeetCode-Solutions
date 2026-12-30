@@ -4,11 +4,14 @@
 
 ## Problem
 
-Given an integer array `nums` sorted in  **non-decreasing order**, remove the duplicates  **in-place**  such that each unique element appears only  **once**. The  **relative order**  of the elements should be kept the  **same**.
+You are given an integer array `nums` sorted in **non-decreasing order**. Let `k` be the number of distinct elements in `nums`.
 
-Consider the number of  *unique elements*  in `nums` to be `k​​​​​​​`​​​​​​​. After removing duplicates, return the number of unique elements `k`.
+Your task is to:
 
-The first `k` elements of `nums` should contain the unique numbers in  **sorted order**. The remaining elements beyond index `k - 1` can be ignored.
+- Modify `nums` **in-place** so that its first `k` elements contain each distinct value exactly once, in sorted order.
+- Return `k`.
+
+Only the first `k` elements of `nums` are checked. The remaining elements can have any value, and you do not need to change the length of the array.
 
  **Custom Judge:** 
 
@@ -27,10 +30,12 @@ for (int i = 0; i < k; i++) {
 
 ```
 
-If all assertions pass, then your solution will be  **accepted**.
+If all assertions pass, then your solution will be **accepted**.
 
  
 
+Original
+C++
  **Example 1:** 
 
 ```
@@ -55,16 +60,16 @@ It does not matter what you leave beyond the returned k (hence they are undersco
 
  **Constraints:** 
 
-- 1 <= nums.length <= 3 * 104
-- -100 <= nums[i] <= 100
-- nums is sorted in non-decreasing order.
+- `1 <= nums.length <= 3 * 104`
+- `-100 <= nums[i] <= 100`
+- `nums` is sorted in **non-decreasing** order.
 
 ## Solution
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 22.5 MB (beats 91.66%)  
-**Submitted:** 2026-11-04T03:28:34.093Z  
+**Memory:** 22.7 MB (beats 18.30%)  
+**Submitted:** 2026-12-30T16:13:24.585Z  
 
 ```cpp
 class Solution {
