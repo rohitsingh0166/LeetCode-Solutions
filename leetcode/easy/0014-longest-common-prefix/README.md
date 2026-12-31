@@ -10,6 +10,8 @@ If there is no common prefix, return an empty string `""`.
 
  
 
+Original
+C++
  **Example 1:** 
 
 ```
@@ -31,16 +33,16 @@ Explanation: There is no common prefix among the input strings.
 
  **Constraints:** 
 
-- 1 <= strs.length <= 200
-- 0 <= strs[i].length <= 200
-- strs[i] consists of only lowercase English letters if it is non-empty.
+- `1 <= strs.length <= 200`
+- `0 <= strs[i].length <= 200`
+- `strs[i]` consists of only lowercase English letters if it is non-empty.
 
 ## Solution
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 11.8 MB (beats 80.85%)  
-**Submitted:** 2026-10-23T18:09:10.434Z  
+**Memory:** 11.9 MB (beats 24.42%)  
+**Submitted:** 2026-12-31T16:20:15.060Z  
 
 ```cpp
 class Solution {
