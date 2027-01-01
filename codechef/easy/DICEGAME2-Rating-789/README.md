@@ -48,9 +48,9 @@ Tie
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0.02 s  
+**Runtime:** 0.01 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-31T16:17:25.156Z  
+**Submitted:** 2027-01-01T17:11:21.928Z  
 
 ```cpp
 #include <bits/stdc++.h>
