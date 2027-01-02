@@ -50,7 +50,7 @@ Tie
 **Language:** C++  
 **Runtime:** 0.01 s  
 **Memory:** N/A  
-**Submitted:** 2027-01-01T17:11:21.928Z  
+**Submitted:** 2027-01-02T16:06:03.967Z  
 
 ```cpp
 #include <bits/stdc++.h>
